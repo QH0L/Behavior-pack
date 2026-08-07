@@ -1,0 +1,50 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "Detection Addon BP v1.5.9",
+		"description": "Minecraft Detection by Angel136381 || JackWorlds",
+		"min_engine_version": [
+			1,
+			20,
+			10
+		],
+		"uuid": "1f8dacbe-c193-43bf-92ec-51bfd0fc0891",
+		"version": [
+			1,
+			5,
+			9
+		]
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "43f26857-01a4-4617-8172-1dcdec41432c",
+			"version": [
+				1,
+				5,
+				8
+			]
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "524f8ddf-a4c4-4be1-ba71-af8efa08c001",
+			"entry": "scripts/main.js",
+			"version": [
+				1,
+				5,
+				9
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.9.0"
+		},
+		{
+			"module_name": "@minecraft/server-ui",
+			"version": "2.1.0"
+		}
+	]
+}
